@@ -1,0 +1,10 @@
+/.vs/
+/.vscode/
+__pycache__/
+node_modules/
+*.log
+*.env
+/.DS_Store
+/.idea/
+/.venv/
+/.pytest_cache/

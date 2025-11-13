@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Kams Website</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Kams Website</h1>
+    <p class="lead">A tiny starter site with a bit of interactivity.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Ask me something</h2>
+      <p>Type a question and I'll pretend to think about it.</p>
+
+      <input id="userInput" type="text" placeholder="e.g., What is HTML?">
+      <button id="askBtn">Ask</button>
+
+      <div id="response" class="response" aria-live="polite"></div>
+    </section>
+
+    <section class="card" id="about">
+      <h2>About</h2>
+      <p>This site is static and runs entirely in your browser. It's a starter template you can extend.</p>
+    </section>
+  </main>
+
+  <footer>
+    <small><a href="https://kams.website" target="_blank" rel="noopener noreferrer">Kams Website</a> · Serve locally with `python -m http.server 8000` or use Live Server</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
